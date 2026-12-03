@@ -1,0 +1,12 @@
+{ ... }:
+''
+  [color]
+  gradient = 1
+  gradient_count = 6
+  gradient_color_1 = '{{colors.primary.default.hex}}'
+  gradient_color_2 = '{{colors.secondary.default.hex}}'
+  gradient_color_3 = '{{colors.tertiary.default.hex}}'
+  gradient_color_4 = '{{colors.primary_container.default.hex}}'
+  gradient_color_5 = '{{colors.secondary_container.default.hex}}'
+  gradient_color_6 = '{{colors.tertiary_container.default.hex}}'
+''
