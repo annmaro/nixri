@@ -25,14 +25,14 @@ The configuration is designed to keep system modules, user modules, package help
 ## Screenshots
 
 <p align="center">
-  <a href="https://codeberg.org/annmaro/nixri/raw/branch/main/assets/Preview1.png" target="_blank">
-    <img src="assets/Preview1.png" width="800" alt="NixOS configuration preview 1" />
+  <a href="https://pub-c000222373344dedae69e5a9b8176bb6.r2.dev/Preview1.png" target="_blank">
+    <img src="https://pub-c000222373344dedae69e5a9b8176bb6.r2.dev/Preview1.png" width="800" alt="NixOS configuration preview 1" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://codeberg.org/annmaro/nixri/raw/branch/main/assets/Preview2.png" target="_blank">
-    <img src="assets/Preview2.png" width="800" alt="NixOS configuration preview 2" />
+  <a href="https://pub-c000222373344dedae69e5a9b8176bb6.r2.dev/Preview2.png" target="_blank">
+    <img src="https://pub-c000222373344dedae69e5a9b8176bb6.r2.dev/Preview2.png" width="800" alt="NixOS configuration preview 2" />
   </a>
 </p>
 
@@ -40,26 +40,26 @@ The configuration is designed to keep system modules, user modules, package help
 <summary>More screenshots</summary>
 
 <p align="center">
-  <a href="https://codeberg.org/annmaro/nixri/raw/branch/main/assets/Preview3.png" target="_blank">
-    <img src="assets/Preview3.png" width="800" alt="NixOS configuration preview 3" />
+  <a href="https://pub-c000222373344dedae69e5a9b8176bb6.r2.dev/Preview3.png" target="_blank">
+    <img src="https://pub-c000222373344dedae69e5a9b8176bb6.r2.dev/Preview3.png" width="800" alt="NixOS configuration preview 3" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://codeberg.org/annmaro/nixri/raw/branch/main/assets/Preview4.png" target="_blank">
-    <img src="assets/Preview4.png" width="800" alt="NixOS configuration preview 4" />
+  <a href="https://pub-c000222373344dedae69e5a9b8176bb6.r2.dev/Preview4.png" target="_blank">
+    <img src="https://pub-c000222373344dedae69e5a9b8176bb6.r2.dev/Preview4.png" width="800" alt="NixOS configuration preview 4" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://codeberg.org/annmaro/nixri/raw/branch/main/assets/Preview5.png" target="_blank">
-    <img src="assets/Preview5.png" width="800" alt="NixOS configuration preview 5" />
+  <a href="https://pub-c000222373344dedae69e5a9b8176bb6.r2.dev/Preview5.png" target="_blank">
+    <img src="https://pub-c000222373344dedae69e5a9b8176bb6.r2.dev/Preview5.png" width="800" alt="NixOS configuration preview 5" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://codeberg.org/annmaro/nixri/raw/branch/main/assets/Preview6.png" target="_blank">
-    <img src="assets/Preview6.png" width="800" alt="NixOS configuration preview 6" />
+  <a href="https://pub-c000222373344dedae69e5a9b8176bb6.r2.dev/Preview6.png" target="_blank">
+    <img src="https://pub-c000222373344dedae69e5a9b8176bb6.r2.dev/Preview6.png" width="800" alt="NixOS configuration preview 6" />
   </a>
 </p>
 
