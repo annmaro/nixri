@@ -5,7 +5,7 @@
     rtkit.enable = true;
     polkit.enable = true;
     soteria.enable = true;
-    pam.services.sddm.enableGnomeKeyring = true;
+    pam.services.greetd.enableGnomeKeyring = true;
     pam.services.swaylock = { };
     sudo.extraConfig = "Defaults pwfeedback";
 

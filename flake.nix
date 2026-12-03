@@ -8,9 +8,10 @@
     flake-parts.url = "github:hercules-ci/flake-parts";
     import-tree.url = "github:vic/import-tree";
 
-    silentSDDM = {
-      url = "github:uiriansan/SilentSDDM";
+    sysc-greet = {
+      url = "github:Nomadcxx/sysc-greet";
       inputs.nixpkgs.follows = "nixpkgs";
+      inputs.gslapper.follows = "gslapper";
     };
 
     nix-flatpak = {
