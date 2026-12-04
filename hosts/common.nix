@@ -9,7 +9,7 @@
   imports = [
     ../modules/core/settings.nix
     ../modules/nixos/desktop/mango.nix
-    ../modules/nixos/desktop/greetd.nix
+    ../modules/nixos/desktop/ly.nix
     (inputs.import-tree ../modules/nixos/core)
     (inputs.import-tree ../modules/nixos/hardware)
     (inputs.import-tree ../modules/nixos/services)

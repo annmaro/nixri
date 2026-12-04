@@ -8,12 +8,6 @@
     flake-parts.url = "github:hercules-ci/flake-parts";
     import-tree.url = "github:vic/import-tree";
 
-    sysc-greet = {
-      url = "github:Nomadcxx/sysc-greet";
-      inputs.nixpkgs.follows = "nixpkgs";
-      inputs.gslapper.follows = "gslapper";
-    };
-
     nix-flatpak = {
       url = "github:gmodena/nix-flatpak?ref=latest";
     };
