@@ -18,7 +18,7 @@ in
   systemd.user.services.rclone-gdrive-comics = {
     Unit = {
       Description = "Optimized Comic-Streaming Cloud Mount for Google Drive";
-      After = [ "network-online.target" ];
+      After = [ "network-online.target" "dashq.service" ];
     };
 
     Service = {
@@ -42,13 +42,13 @@ in
       RestartSec = "10s";
     };
 
-    Install.WantedBy = [ "default.target" ];
+    Install.WantedBy = [ "graphical-session.target" ];
   };
 
   systemd.user.services.rclone-gdrive-passwords = {
     Unit = {
       Description = "Google Drive Mount for KeePassXC Vault";
-      After = [ "network-online.target" ];
+      After = [ "network-online.target" "dashq.service" ];
     };
 
     Service = {
@@ -68,6 +68,6 @@ in
       RestartSec = "10s";
     };
 
-    Install.WantedBy = [ "default.target" ];
+    Install.WantedBy = [ "graphical-session.target" ];
   };
 }

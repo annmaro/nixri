@@ -1,4 +1,4 @@
-{ config, pkgs, self, ... }:
+{ config, lib, pkgs, self, ... }:
 
 let
   rmpd = pkgs.callPackage "${self}/modules/packages/rmpd.nix" { };
@@ -29,7 +29,7 @@ in
   systemd.user.services.rmpd = {
     Unit = {
       Description = "rmpd - Rust Music Player Daemon";
-      After = [ "network.target" "pipewire.service" ];
+      After = [ "network.target" "pipewire.service" "dashq.service" ];
     };
 
     Service = {
@@ -38,11 +38,16 @@ in
       StateDirectory = "rmpd";
     };
 
-    Install.WantedBy = [ "default.target" ];
+    Install.WantedBy = [ "graphical-session.target" ];
   };
 
   services.mpdris2 = {
     enable = true;
     settings.Library.music_dir = "${config.home.homeDirectory}/Music";
+  };
+
+  systemd.user.services.mpdris2 = {
+    Unit.After = [ "dashq.service" "rmpd.service" ];
+    Install.WantedBy = lib.mkForce [ "graphical-session.target" ];
   };
 }

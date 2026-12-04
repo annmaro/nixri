@@ -1,4 +1,4 @@
-{ config, ... }:
+{ config, lib, ... }:
 
 {
   services.syncthing = {
@@ -13,5 +13,15 @@
         };
       };
     };
+  };
+
+  systemd.user.services.syncthing = {
+    Unit.After = [ "dashq.service" ];
+    Install.WantedBy = lib.mkForce [ "graphical-session.target" ];
+  };
+
+  systemd.user.services.syncthing-init = {
+    Unit.After = [ "dashq.service" ];
+    Install.WantedBy = lib.mkForce [ "graphical-session.target" ];
   };
 }

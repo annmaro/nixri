@@ -1,7 +1,18 @@
-{ pkgs, ... }:
+{ lib, pkgs, ... }:
 
 {
   environment.systemPackages = [ pkgs.pipewire.jack ];
+
+  systemd.user.services = {
+    devmon = {
+      wantedBy = lib.mkForce [ "graphical-session.target" ];
+      after = [ "dashq.service" ];
+    };
+    gcr-ssh-agent = {
+      wantedBy = lib.mkForce [ "graphical-session.target" ];
+      after = [ "dashq.service" ];
+    };
+  };
 
   services = {
     libinput.enable = true;

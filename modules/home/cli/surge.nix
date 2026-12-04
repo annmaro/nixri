@@ -1,4 +1,4 @@
-{ inputs, ... }:
+{ inputs, lib, ... }:
 
 {
   imports = [
@@ -7,7 +7,7 @@
 
   programs.surge = {
     enable = true;
-    # Run the background daemon as a systemd user service alongside aria2.
+    # Run the background daemon as a systemd user service.
     headless.enable = true;
     settings = {
       general = {
@@ -15,5 +15,10 @@
         default_download_dir = "";
       };
     };
+  };
+
+  systemd.user.services.surge = {
+    Unit.After = [ "dashq.service" ];
+    Install.WantedBy = lib.mkForce [ "graphical-session.target" ];
   };
 }
