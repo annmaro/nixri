@@ -21,9 +21,10 @@
   systemctl --user import-environment DISPLAY WAYLAND_DISPLAY XDG_CURRENT_DESKTOP XDG_SESSION_TYPE XDG_SESSION_ID NIXOS_OZONE_WL XCURSOR_THEME XCURSOR_SIZE MANGO_INSTANCE_SIGNATURE GNOME_KEYRING_CONTROL SSH_AUTH_SOCK || true
   systemctl --user reset-failed || true
 
-  # Restart dashq, Fnott, and Soteria now that compositor & session variables are registered
+  # Restart dashq, Fnott, Foot, and Soteria now that compositor & session variables are registered
   systemctl --user restart dashq.service || true
   systemctl --user restart fnott.service || true
+  systemctl --user restart foot.service || true
   systemctl --user restart polkit-soteria.service || true
 
   # Restore the saved wallpaper once. Theme generation happens when a wallpaper is selected.
