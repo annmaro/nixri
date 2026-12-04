@@ -122,11 +122,11 @@
         "wlctl": "wlctl"
       },
       "locked": {
-        "lastModified": 1796418983,
-        "narHash": "sha256-J2B1TzmwqgsPquT8xpPSx9VLr8dCKDNi0LP2oP+bj8o=",
+        "lastModified": 1796419835,
+        "narHash": "sha256-dP+CoqXYXuu/DS/1COi5NuHXOI1T+THosJQPhrKrx3k=",
         "owner": "annmaro",
         "repo": "dashq",
-        "rev": "714c37c7d82125745a060811f64ab32905abe166",
+        "rev": "784dd65e692bb5c943064f790d7b9f5277b608bc",
         "type": "github"
       },
       "original": {
