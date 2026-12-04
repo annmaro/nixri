@@ -6,7 +6,6 @@
     polkit.enable = true;
     soteria.enable = true;
     pam.services.ly.enableGnomeKeyring = true;
-    pam.services.swaylock = { };
     sudo.extraConfig = "Defaults pwfeedback";
 
     apparmor = {

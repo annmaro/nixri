@@ -2,35 +2,27 @@
 
 let
   mangoPkg = inputs.mango.packages.${pkgs.stdenv.hostPlatform.system}.mango;
+  dashqPkg = inputs.dashq.packages.${pkgs.stdenv.hostPlatform.system}.default;
 in
 {
   home-manager.sharedModules = [
     (
       { ... }:
       {
-
-        # 1. Configure Swaylock / Swaylock-effects
-        # Managed via dynamic Matugen template in ~/.config/swaylock/config
-        programs.swaylock = {
-          enable = true;
-          # Force home-manager to use the swaylock-effects package for blur features
-          package = pkgs.swaylock-effects;
-        };
-
-        # 2. Configure Swayidle (Idling daemon for Mango)
+        # Configure Swayidle (Idling daemon for Mango) using dashq screenlock
         services.swayidle = {
           enable = true;
 
           # Updated syntax: events is now an attrset keyed by the event name
           events = {
-            before-sleep = "${pkgs.swaylock-effects}/bin/swaylock -f";
+            before-sleep = "${dashqPkg}/bin/dashq lock";
           };
 
           timeouts = [
             # Timeout 1: Lock the screen after 10 minutes of inactivity
             {
               timeout = 600;
-              command = "${pkgs.swaylock-effects}/bin/swaylock -f";
+              command = "${dashqPkg}/bin/dashq lock";
             }
             # Turn off the displays via Mango after 15 minutes of inactivity
             {

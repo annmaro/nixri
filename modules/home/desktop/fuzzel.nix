@@ -235,7 +235,7 @@ let
       ) || exit 0
 
       case "$choice" in
-        Lock) exec swaylock ;;
+        Lock) exec dashq lock ;;
         Logout) exec mmsg dispatch quit ;;
         Suspend) exec systemctl suspend ;;
         Hibernate) exec systemctl hibernate ;;

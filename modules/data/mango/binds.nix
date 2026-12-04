@@ -61,7 +61,7 @@
     "SUPER+SHIFT,v,togglefloating"
     "SUPER+SHIFT,m,switch_proportion_preset"
     "SUPER+SHIFT,n,togglemaximizescreen"
-    "SUPER+CTRL,l,spawn,swaylock"
+    "SUPER+CTRL,l,spawn_shell,dashq lock"
     "SUPER,F9,spawn,toggle-night-mode"
 
     # Window focus navigation
