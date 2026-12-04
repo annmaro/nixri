@@ -95,7 +95,7 @@ let
 
     # System
     { key = "Mod + Shift + E"; desc = "Toggle Logout Menu (fuzzel)"; cat = "System"; subcat = "Session"; }
-    { key = "Mod + Ctrl + L"; desc = "Lock screen (Swaylock)"; cat = "System"; subcat = "Session"; }
+    { key = "Mod + Ctrl + L"; desc = "Lock screen (dashq)"; cat = "System"; subcat = "Session"; }
     { key = "Mod + R"; desc = "Reload compositor config"; cat = "System"; subcat = "Config"; }
     { key = "Mod + Shift + S"; desc = "Capture interactive area selection"; cat = "System"; subcat = "Screenshot"; }
     { key = "Mod + Shift + R"; desc = "Start screen recording"; cat = "System"; subcat = "Recording"; }
