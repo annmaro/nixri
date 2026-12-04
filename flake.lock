@@ -122,11 +122,11 @@
         "wlctl": "wlctl"
       },
       "locked": {
-        "lastModified": 1796260112,
-        "narHash": "sha256-wDVxtBQ2AczvGoiyDU5OgEjVg9tne9kPaI4zn5Wev5U=",
+        "lastModified": 1796405121,
+        "narHash": "sha256-1MyblmLUAvCNQ/68Zhku/f6R47WZHwotdgRZ86rrhHo=",
         "owner": "annmaro",
         "repo": "dashq",
-        "rev": "deb11c947a0c3ef880110c40a242782655452814",
+        "rev": "3a820e9c62af2240d57782b35046f5f0ade6f100",
         "type": "github"
       },
       "original": {
@@ -769,11 +769,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796339367,
-        "narHash": "sha256-Wou0Os/HbQEfiFsCL1eMzxoanxHvBTAPHYtE9oQFA78=",
+        "lastModified": 1796377519,
+        "narHash": "sha256-lOdSccfpVuY3gvxgDsMzCsn1RMsgzZ/kTsBmxKaKLgc=",
         "owner": "SurgeDM",
         "repo": "Surge",
-        "rev": "8f8b962abd289073b8d5585a86ac0849c826bfde",
+        "rev": "d37b723e33f01f55c89b0df70911243e78d81365",
         "type": "github"
       },
       "original": {
