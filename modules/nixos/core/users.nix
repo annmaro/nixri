@@ -18,6 +18,7 @@ in
   users.mutableUsers = true;
   users.users.${username} = {
     isNormalUser = true;
+    linger = true;
     extraGroups = [
       "wheel"
       "input"
