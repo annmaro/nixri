@@ -116,6 +116,11 @@
       url = "github:SurgeDM/Surge";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    lidm = {
+      url = "git+https://github.com/javalsai/lidm";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =

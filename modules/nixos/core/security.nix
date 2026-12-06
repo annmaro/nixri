@@ -5,7 +5,7 @@
     rtkit.enable = true;
     polkit.enable = true;
     soteria.enable = true;
-    pam.services.ly.enableGnomeKeyring = true;
+    pam.services.login.enableGnomeKeyring = true;
     sudo.extraConfig = "Defaults pwfeedback";
 
     apparmor = {
