@@ -324,7 +324,11 @@
     },
     "flake-utils_4": {
       "inputs": {
-        "systems": "systems_5"
+        "systems": [
+          "mango",
+          "scenefx",
+          "systems"
+        ]
       },
       "locked": {
         "lastModified": 1731533236,
@@ -342,11 +346,7 @@
     },
     "flake-utils_5": {
       "inputs": {
-        "systems": [
-          "mango",
-          "scenefx",
-          "systems"
-        ]
+        "systems": "systems_7"
       },
       "locked": {
         "lastModified": 1731533236,
@@ -455,27 +455,6 @@
         "owner": "vic",
         "repo": "import-tree",
         "type": "github"
-      }
-    },
-    "lidm": {
-      "inputs": {
-        "flake-utils": "flake-utils_4",
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1795530883,
-        "narHash": "sha256-cZNnuMrR69+GlaM22wA+7J0td2YxpGVhqNDHFb8yAl0=",
-        "ref": "refs/heads/master",
-        "rev": "ee17dbfa9359e20dfe0871321c743959300ea072",
-        "revCount": 386,
-        "type": "git",
-        "url": "https://github.com/javalsai/lidm"
-      },
-      "original": {
-        "type": "git",
-        "url": "https://github.com/javalsai/lidm"
       }
     },
     "mango": {
@@ -722,7 +701,6 @@
         "helium": "helium",
         "home-manager": "home-manager",
         "import-tree": "import-tree",
-        "lidm": "lidm",
         "mango": "mango",
         "nix-flatpak": "nix-flatpak",
         "nix-index-database": "nix-index-database",
@@ -733,6 +711,7 @@
         "nvf": "nvf",
         "spicetify-nix": "spicetify-nix",
         "surge": "surge",
+        "sysc-greet": "sysc-greet",
         "thunderbird-catppuccin": "thunderbird-catppuccin",
         "wrapper-modules": "wrapper-modules",
         "yt-x": "yt-x"
@@ -740,12 +719,12 @@
     },
     "scenefx": {
       "inputs": {
-        "flake-utils": "flake-utils_5",
+        "flake-utils": "flake-utils_4",
         "nixpkgs": [
           "mango",
           "nixpkgs"
         ],
-        "systems": "systems_6"
+        "systems": "systems_5"
       },
       "locked": {
         "lastModified": 1782624992,
@@ -766,7 +745,7 @@
         "nixpkgs": [
           "nixpkgs"
         ],
-        "systems": "systems_7"
+        "systems": "systems_6"
       },
       "locked": {
         "lastModified": 1796120470,
@@ -801,6 +780,30 @@
         "owner": "SurgeDM",
         "repo": "Surge",
         "type": "github"
+      }
+    },
+    "sysc-greet": {
+      "inputs": {
+        "flake-utils": "flake-utils_5",
+        "gslapper": [
+          "gslapper"
+        ],
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796322911,
+        "narHash": "sha256-R7/333BWT2CCdXi4HIOis68SG9Qa19E7cyMTtpUxdww=",
+        "ref": "refs/heads/master",
+        "rev": "6b4ded2cca0a8b31a0e6e393edbaa5114c27ddaa",
+        "revCount": 633,
+        "type": "git",
+        "url": "http://localhost:3000/localadmin/sysc-greet.git"
+      },
+      "original": {
+        "type": "git",
+        "url": "http://localhost:3000/localadmin/sysc-greet.git"
       }
     },
     "systems": {
@@ -865,21 +868,6 @@
     },
     "systems_5": {
       "locked": {
-        "lastModified": 1681028828,
-        "narHash": "sha256-Vy1rq5AaRuLzOxct8nz4T6wlgyUR7zLU309k9mBC768=",
-        "owner": "nix-systems",
-        "repo": "default",
-        "rev": "da67096a3b9bf56a91d16901293e51ba5b49a27e",
-        "type": "github"
-      },
-      "original": {
-        "owner": "nix-systems",
-        "repo": "default",
-        "type": "github"
-      }
-    },
-    "systems_6": {
-      "locked": {
         "lastModified": 1689347949,
         "narHash": "sha256-12tWmuL2zgBgZkdoB6qXZsgJEH9LR3oUgpaQq2RbI80=",
         "owner": "nix-systems",
@@ -893,13 +881,28 @@
         "type": "github"
       }
     },
-    "systems_7": {
+    "systems_6": {
       "locked": {
         "lastModified": 1791244623,
         "narHash": "sha256-uuanbkFk8a313Zfrxdcz8Us/yQtaxNnKJtX8v0ZPpd8=",
         "owner": "nix-systems",
         "repo": "default",
         "rev": "d36eeed142f88b5a636f2e3856a53c61654cf29b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-systems",
+        "repo": "default",
+        "type": "github"
+      }
+    },
+    "systems_7": {
+      "locked": {
+        "lastModified": 1681028828,
+        "narHash": "sha256-Vy1rq5AaRuLzOxct8nz4T6wlgyUR7zLU309k9mBC768=",
+        "owner": "nix-systems",
+        "repo": "default",
+        "rev": "da67096a3b9bf56a91d16901293e51ba5b49a27e",
         "type": "github"
       },
       "original": {

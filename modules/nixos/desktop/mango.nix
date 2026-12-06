@@ -8,6 +8,21 @@
 
 let
   mangoPkg = inputs.mango.packages.${pkgs.stdenv.hostPlatform.system}.mango;
+  startMangoScript = pkgs.callPackage ../../packages/mango-scripts/start-mango.nix {
+    inherit mangoPkg;
+  };
+  startMangoDesktop = lib.hiPrio (
+    pkgs.writeTextDir "share/wayland-sessions/mango.desktop" ''
+      [Desktop Entry]
+      Encoding=UTF-8
+      Name=Mango
+      DesktopNames=mango;wlroots
+      Comment=mango WM (with DP-1 HDR/Vulkan detection)
+      Exec=${startMangoScript}/bin/start-mango
+      Icon=mango
+      Type=Application
+    ''
+  );
 in
 {
   imports = [
@@ -18,6 +33,8 @@ in
   config = lib.mkIf (config.systemSettings.desktop == "mango") {
     environment.systemPackages = with pkgs; [
       mangoPkg
+      startMangoScript
+      startMangoDesktop
       wlr-randr
       cliphist
       satty

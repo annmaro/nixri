@@ -117,9 +117,10 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    lidm = {
-      url = "git+https://github.com/javalsai/lidm";
+    sysc-greet = {
+      url = "git+http://localhost:3000/localadmin/sysc-greet.git";
       inputs.nixpkgs.follows = "nixpkgs";
+      inputs.gslapper.follows = "gslapper";
     };
   };
 
