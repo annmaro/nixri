@@ -118,7 +118,7 @@
     };
 
     sysc-greet = {
-      url = "git+http://localhost:3000/localadmin/sysc-greet.git";
+      url = "github:Nomadcxx/sysc-greet";
       inputs.nixpkgs.follows = "nixpkgs";
       inputs.gslapper.follows = "gslapper";
     };
